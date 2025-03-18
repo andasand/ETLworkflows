@@ -72,12 +72,6 @@ This ETL documentation aligns with real-world applications based on my experienc
 - **Serverless API Development** – Deploying RESTful services with AWS API Gateway and Lambda.
 - **Security & Compliance** – Implementing IAM policies, data stewardship, and governance frameworks.
 
-## Additional Resources
-For more details on ETL and serverless architectures, explore:
-- [AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
-- [AWS Glue Documentation](https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html)
-- [Serverless Architecture Academy YouTube](https://www.youtube.com/@SoftwareArchitectureAcademy/playlists)
-
 ## Conclusion
 Choosing the right ETL workflow depends on business needs, infrastructure, and performance considerations. Whether opting for ETL, ELT, or serverless approaches, understanding transformation locations and data movement strategies is crucial.
 
